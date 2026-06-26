@@ -1,21 +1,21 @@
 <h1 align="center">Hi there, I'm Sanjay Reddy 👋</h1>
 
 <p align="center">
-  <a href="https://github.com/uppulasanjayreddy">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Final-Year+CS+Student;Aspiring+Frontend+Engineer;React+%7C+TypeScript+%7C+JavaScript;Currently+prepping+for+Microsoft+%F0%9F%9A%80" alt="Typing SVG" />
+  <a href="https://github.com/uppulasanjayreddy-lgtm">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Final-Year+ECE+Student;Aspiring+Frontend+Engineer;React+%7C+TypeScript+%7C+JavaScript;Currently+prepping+for+Microsoft+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=uppulasanjayreddy&label=Profile%20Views&color=58A6FF&style=flat-square" alt="profile views" />
-  <a href="https://github.com/uppulasanjayreddy?tab=followers"><img src="https://img.shields.io/github/followers/uppulasanjayreddy?label=Followers&style=flat-square&color=58A6FF" alt="followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=uppulasanjayreddy-lgtm&label=Profile%20Views&color=58A6FF&style=flat-square" alt="profile views" />
+  <a href="https://github.com/uppulasanjayreddy-lgtm?tab=followers"><img src="https://img.shields.io/github/followers/uppulasanjayreddy-lgtm?label=Followers&style=flat-square&color=58A6FF" alt="followers" /></a>
 </p>
 
 ---
 
 ### 🎓 About Me
 
-- 🎓 Final-year student, building toward a career in frontend engineering
+- 🎓 Final-year ECE student transitioning into frontend engineering
 - 💻 Currently sharpening my skills in **React**, **TypeScript**, and modern UI development
 - 🎯 Actively preparing for the **Microsoft Frontend Engineer** selection process
 - 🌱 Learning in public — every repo here is a step on that path
@@ -45,16 +45,16 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uppulasanjayreddy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uppulasanjayreddy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uppulasanjayreddy-lgtm&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uppulasanjayreddy-lgtm&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=uppulasanjayreddy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=uppulasanjayreddy-lgtm&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uppulasanjayreddy&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uppulasanjayreddy-lgtm&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
